@@ -1,3 +1,12 @@
+## RREGISTER
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/289701f0-6999-481d-a052-198a8707658f" />
+
+## LOGIN
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7c321dce-6353-47cb-951a-83fc5646c47d" />
+
+## GET KOMIK
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/32a7d349-bffa-4351-842d-77fac67b85bd" />
+
 ## GET GENRE
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/69710eb2-57af-423a-b2ff-e053c53e7773" />
 
